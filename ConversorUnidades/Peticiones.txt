@@ -1,0 +1,38 @@
+Checklist / Índice de tareas
+
+## Índice
+- [ ] 1. Copia y ejecuta el código base
+- [ ] 2. Agrega `ttk`
+- [ ] 3. Personaliza la vista
+- [ ] 4. Comenta el código
+- [ ] 5. Botón adicional (opcional, recomendado)
+
+---
+
+## [ ] 1. Copia y ejecuta el código base
+- [ ] Copia los cuatro archivos: `modelo.py`, `vista.py`, `controlador.py`, `main.py`.
+- [ ] Verifica que la aplicación corra sin errores antes de modificar.
+
+## [ ] 2. Agrega `ttk`
+En `vista.py`, reemplaza widgets de Tkinter básico por `ttk`:
+- [ ] Agrega `from tkinter import ttk` al inicio de `vista.py`.
+- [ ] Cambia `tk.Button` → `ttk.Button`.
+- [ ] Cambia `tk.Entry` → `ttk.Entry`.
+
+## [ ] 3. Personaliza la vista
+Realiza al menos **3** cambios en `vista.py`:
+- [ ] Cambiar color de fondo de la ventana.
+- [ ] Modificar tamaño inicial con `root.geometry("anchoxalto")`.
+- [ ] Cambiar la fuente del `Listbox` o `Label`.
+- [ ] Agregar un `Label` de título en la parte superior.
+- [ ] Modificar el texto de los botones.
+
+> Nota: todas estas modificaciones van en `vista.py`. El modelo no debe tocarse.
+
+## [ ] 4. Comenta el código
+- [ ] Agrega comentarios en cada método explicando su propósito.
+- [ ] Enfócate en explicar el **por qué**, no solo el **qué**.
+
+## [ ] 5. Botón adicional (opcional, recomendado)
+- [ ] Si lo consideras útil, agrega un botón nuevo (ejemplo: marcar tarea como completada).
+- [ ] Justifica en un comentario dentro del código por qué se agregó y qué problema resuelve.
